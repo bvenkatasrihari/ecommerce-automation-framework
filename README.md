@@ -1,6 +1,6 @@
 # E-Commerce UI Test Automation Framework
 
-[![CI Build Status](https://github.com/<your-username>/ecommerce-automation-framework/actions/workflows/ci.yml/badge.svg)](https://github.com/<your-username>/ecommerce-automation-framework/actions/workflows/ci.yml)
+[![CI Build Status](https://github.com/bvenkatasrihari/ecommerce-automation-framework/actions/workflows/ci.yml/badge.svg)](https://github.com/bvenkatasrihari/ecommerce-automation-framework/actions/workflows/ci.yml)
 ![Java](https://img.shields.io/badge/Java-17-orange)
 ![Selenium](https://img.shields.io/badge/Selenium-4.27.0-green)
 ![TestNG](https://img.shields.io/badge/TestNG-7.10.2-blue)
