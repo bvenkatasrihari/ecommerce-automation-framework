@@ -1,0 +1,38 @@
+name: E-Commerce UI Automation CI
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+  schedule:
+    - cron: '0 2 * * *'
+
+jobs:
+  ui-tests:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 17 with Maven cache
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+          cache: 'maven'
+
+      - name: Run Selenium TestNG suite (Headless Chrome)
+        run: mvn clean test -Dheadless=true -Dbrowser=chrome
+
+      - name: Upload Extent Reports and Failure Screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: test-reports-and-screenshots
+          path: |
+            reports/
+            screenshots/
+            logs/
+          retention-days: 14
