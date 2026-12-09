@@ -1,12 +1,12 @@
 # E-Commerce UI Test Automation Framework
 
 [![CI Build Status](https://github.com/bvenkatasrihari/ecommerce-automation-framework/actions/workflows/ci.yml/badge.svg)](https://github.com/bvenkatasrihari/ecommerce-automation-framework/actions/workflows/ci.yml)
-![Java](https://img.shields.io/badge/Java-17-orange)
+![Java](https://img.shields.io/badge/Java-25-orange)
 ![Selenium](https://img.shields.io/badge/Selenium-4.27.0-green)
 ![TestNG](https://img.shields.io/badge/TestNG-7.10.2-blue)
 ![Maven](https://img.shields.io/badge/Maven-3.9+-blueviolet)
 
-A production-quality, interview-ready Selenium WebDriver 4 + TestNG UI automation framework built in Java 17 against [SauceDemo](https://www.saucedemo.com). It demonstrates Page Object Model (POM), thread-safe parallel execution, Excel & JSON data-driven testing, Extent Reports 5 HTML reporting with failure screenshots, automatic retry logic, Log4j2 logging, and GitHub Actions CI.
+A production-quality, interview-ready Selenium WebDriver 4 + TestNG UI automation framework built in Java 25 against [SauceDemo](https://www.saucedemo.com). It demonstrates Page Object Model (POM), thread-safe parallel execution, Excel & JSON data-driven testing, Extent Reports 5 HTML reporting with failure screenshots, automatic retry logic, Log4j2 logging, and GitHub Actions CI.
 
 ---
 
@@ -14,7 +14,7 @@ A production-quality, interview-ready Selenium WebDriver 4 + TestNG UI automatio
 
 | Component | Technology | Version | Purpose |
 | --- | --- | --- | --- |
-| Language | Java | 17 | Core implementation |
+| Language | Java | 25 (LTS) | Core implementation |
 | Build Tool | Maven | 3.9+ | Dependency & test lifecycle management |
 | Browser Automation | Selenium WebDriver (Selenium Manager) | 4.27.0 | Cross-browser UI automation (Chrome, Firefox, Edge) |
 | Test Runner | TestNG | 7.10.2 | Test orchestration, groups, `@DataProvider`, parallel runs |
@@ -86,7 +86,7 @@ ecommerce-automation/
 
 ## Prerequisites & Setup
 
-1. **JDK 17** installed and `JAVA_HOME` configured.
+1. **JDK 25 (LTS)** installed and `JAVA_HOME` configured.
 2. **Apache Maven 3.9+** installed and available on `PATH`.
 3. **Browser** installed locally (`Chrome`, `Firefox`, or `Edge`). Selenium Manager (built into Selenium 4) automatically downloads and caches the matching driver binary.
 4. Clone the repository and enter the project directory:
@@ -144,9 +144,14 @@ mvn clean test -Dheadless=true -DretryCount=2 -Dtimeout=15
 | **Execution Logs** | `logs/automation.log` | Written simultaneously to console and rolling file (`10MB` max size, up to 5 archives) via `log4j2.xml`. |
 
 ### Report Preview
-> _Placeholder: Replace with an actual screenshot of `reports/TestReport_<timestamp>.html` after opening it in a browser._
->
-> `![Extent Report Screenshot](docs/images/extent-report-placeholder.png)`
+
+**Extent Report — Dashboard Overview**
+
+![Extent Report Dashboard](docs/images/extent-report-dashboard.png)
+
+**Extent Report — Test Execution Details**
+
+![Extent Report Test Details](docs/images/extent-report-tests.png)
 
 ---
 
